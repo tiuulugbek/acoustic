@@ -1,0 +1,5 @@
+nohup: ignoring input
+
+> push-sender@1.0.0 start
+> node dist/server.js
+
