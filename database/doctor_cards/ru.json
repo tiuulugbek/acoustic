@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "img": "https://sluh.by/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2022/03/konsultacia-detskogo-surdologa.jpg.webp",
+        "doctorsName": "Матвеев Константин Николаевич",
+        "aboutDoctor": "Зав. сурдологическим отделением. Врач сурдолог-оториноларинголог I категории. Прием взрослых и детей.",
+        "experience": "Стаж работы: с 2007 года",
+        "link": ""
+    },
+    {
+        "id": 2,
+        "img": "https://sluh.by/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2022/03/konsultacia-detskogo-surdologa.jpg.webp",
+        "doctorsName": " Чичеров Константин Валерьевич",
+        "aboutDoctor": "Врач сурдолог-оториноларинголог высшей категории. Ведет прием взрослых и детей.",
+        "experience": "Стаж работы: с 2002 года",
+        "link": ""
+    },
+    {
+        "id": 3,
+        "img": "https://sluh.by/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2022/03/konsultacia-detskogo-surdologa.jpg.webp",
+        "doctorsName": " Засенко Ирина Леонидовна",
+        "aboutDoctor": "Врач сурдолог-оториноларинголог I категории. Ведет прием взрослых и детей.",
+        "experience": "Стаж работы: с 2002 года",
+        "link": ""
+    },
+    {
+        "id": 4,
+        "img": "https://sluh.by/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2022/03/konsultacia-detskogo-surdologa.jpg.webp",
+        "doctorsName": " Хайрулина Светлана Ивановна",
+        "aboutDoctor": "Врач сурдолог-оториноларинголог I категории. Ведет прием взрослых и детей с рождения.",
+        "experience": "Стаж работы: с 2007 года",
+        "link": ""
+    },
+    {
+        "id": 5,
+        "img": "https://sluh.by/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2022/03/konsultacia-detskogo-surdologa.jpg.webp",
+        "doctorsName": " Морева Елена Васильевна",
+        "aboutDoctor": "Врач сурдолог-оториноларинголог высшей категории. Ведет прием взрослых и детей.",
+        "experience": "Стаж работы: с 2004 года",
+        "link": ""
+    },
+    {
+        "id": 6,
+        "img": "https://sluh.by/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2022/03/konsultacia-detskogo-surdologa.jpg.webp",
+        "doctorsName": " Смолик Мария Ахмедшейховна",
+        "aboutDoctor": "Врач сурдолог-оториноларинголог I категории. Ведет прием взрослых и детей.",
+        "experience": "Стаж работы: с 2009 года",
+        "link": ""
+    }
+]

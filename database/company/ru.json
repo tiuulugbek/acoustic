@@ -1,0 +1,29 @@
+[
+    {
+      "id": 1,
+      "name": "BHM Contact mini",
+      "description": "это цифровая костнопроводящая слуховая система.",
+      "post": "BHM Contact mini — это цифровая костнопроводящая слуховая система.",
+      "phone": "+7 (123) 456-78-90",
+      "img": "https://sluh.by/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2023/04/frame-13.jpg.webp",
+      "img_post": "https://sluh.by/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2024/08/cochlear-v-nalichii.png.webp"
+    },
+    {
+      "id": 2,
+      "name": "Oticon Medical Ponto 5",
+      "description": " это система слухопротезирования на костной проводимости (BAHS), при которой звук передаётся не через кожу, а напрямую через кость во внутреннее ухо.",
+      "post": "Oticon Medical Ponto 5 — это система слухопротезирования на костной проводимости (BAHS), при которой звук передаётся не через кожу, а напрямую через кость во внутреннее ухо.",
+      "phone": "+7 (123) 456-78-90",
+      "img": "https://sluh.by/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2023/04/frame-13.jpg.webp",
+      "img_post": "https://sluh.by/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2024/08/cochlear-v-nalichii.png.webp"
+    },
+    {
+      "id": 3,
+      "name": "BHM Contact mini",
+      "description": "нехирургическое решение для слуха с костной проводимостью",
+      "post": "BHM Contact mini — нехирургическое решение для слуха с костной проводимостью",
+      "phone": "+7 (123) 456-78-90",
+      "img": "https://sluh.by/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2023/04/frame-13.jpg.webp",
+      "img_post": "https://sluh.by/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2024/08/cochlear-v-nalichii.png.webp"
+    }
+  ]

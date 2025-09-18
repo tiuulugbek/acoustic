@@ -1,0 +1,29 @@
+[
+    {
+      "id": 1,
+      "name": "BHM Contact mini",
+      "description": "bu suyak orqali tovush o‘tkazuvchi raqamli eshitish tizimi.",
+      "post": "BHM Contact mini — bu suyak orqali tovush o‘tkazuvchi raqamli eshitish tizimi.",
+      "phone": "+7 (123) 456-78-90",
+      "img": "https://sluh.by/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2023/04/frame-13.jpg.webp",
+      "img_post": "https://sluh.by/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2024/08/cochlear-v-nalichii.png.webp"
+    },
+    {
+      "id": 2,
+      "name": "Oticon Medical Ponto 5",
+      "description": "bu suyak orqali eshitishni yaxshilovchi (BAHS) tizim bo‘lib, tovushni teri ustidan o‘tmay, bevosita suyak orqali ichki quloqqa yetkazadi.",
+      "post": "ReSound — qulay va sifatli eshitish uchun ideal tanlov.",
+      "phone": "+7 (123) 456-78-90",
+      "img": "https://sluh.by/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2023/04/frame-13.jpg.webp",
+      "img_post": "https://sluh.by/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2024/08/cochlear-v-nalichii.png.webp"
+    },
+    {
+      "id": 3,
+      "name": "BHM Contact mini",
+      "description": "BHM Contact mini — jarrohliksiz, suyak orqali eshitish yechimi",
+      "post": "BHM Contact mini — jarrohliksiz, suyak orqali eshitish yechimi",
+      "phone": "+7 (123) 456-78-90",
+      "img": "https://sluh.by/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2023/04/frame-13.jpg.webp",
+      "img_post": "https://sluh.by/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2024/08/cochlear-v-nalichii.png.webp"
+    }
+  ]
