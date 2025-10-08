@@ -4,7 +4,6 @@ import { join } from "path";
 import { ClientError } from "../utils/error.handle";
 import { CreateDoctorDto } from "./dto/doctor.cards.dto";
 import { ParamId } from "./dto/services.dto";
-import { CreateCatalogCardsDto, UpdateCatalogCardsDto } from "./dto/catalog.cards.dto";
 import { CreateHearingToolDto, UpdateHearingToolDto } from "./dto/hearing.tool";
 
 const getHearingTool = (req: Request, res: Response, next: NextFunction) => {
@@ -41,7 +40,10 @@ const addHearingTool = (req: Request, res: Response, next: NextFunction) => {
         name,
         price,
         company_id,
-        catalog_id
+        catalog_id,
+        other,
+        anotherOther,
+        imgRange,
     } = req.body as CreateHearingToolDto
 
     try {
@@ -56,8 +58,11 @@ const addHearingTool = (req: Request, res: Response, next: NextFunction) => {
             catalog_id:catalog_id,
             company_id: company_id,
             name: name['ru'],
-            description: description['ru']
-            
+            description: description['ru'],
+            other: other,
+            anotherOther: anotherOther,
+            imgRange: imgRange,
+          
         })
         let result_uz = JSON.parse(readFileSync(join(process.cwd(), 'database', 'hearing_tools', `uz.json`), 'utf-8'))
 
@@ -69,7 +74,10 @@ const addHearingTool = (req: Request, res: Response, next: NextFunction) => {
             name: name['uz'],
             company_id: company_id,
             catalog_id:catalog_id,
-            description: description['uz']
+            description: description['uz'],
+            other: other,
+            anotherOther: anotherOther,
+            imgRange: imgRange,
         })
 
         writeFileSync(join(process.cwd(), 'database', 'hearing_tools', `ru.json`), JSON.stringify(result_ru, null, 4))
@@ -89,9 +97,13 @@ const updateHearingTool = (req: Request, res: Response, next: NextFunction) => {
         price,
         description,
         company_id,
-        catalog_id
+        catalog_id,
+        other,
+        anotherOther,
+        imgRange,
     } = req.body as UpdateHearingToolDto
 
+    console.log("shunga kirdiku")
     const { id } = req.params as unknown as ParamId
 
     try {
@@ -108,6 +120,9 @@ const updateHearingTool = (req: Request, res: Response, next: NextFunction) => {
                 el.catalog_id = catalog_id ? catalog_id : el.catalog_id
                 el.company_id = (company_id ? company_id : el.company_id)
                 el.description = (description ? description['ru'] : el.description)
+                el.other = other
+                el.anotherOther = anotherOther
+                el.imgRange = (imgRange ? imgRange : el.imgRange)
             }
         })
         result_uz.map(el => {
@@ -119,6 +134,9 @@ const updateHearingTool = (req: Request, res: Response, next: NextFunction) => {
                 el.catalog_id = catalog_id ? catalog_id : el.catalog_id
                 el.company_id = (company_id ? company_id : el.company_id)
                 el.description = (description ? description['uz'] : el.description)
+                el.other = other
+                el.anotherOther = anotherOther
+                el.imgRange = (imgRange ? imgRange : el.imgRange)
             }
         })
 
