@@ -1,6 +1,19 @@
 import { Type } from "class-transformer"
-import { IsBoolean, IsNumber, IsOptional, IsString, ValidateNested } from "class-validator"
+import { IsArray, IsBoolean, IsNumber, IsOptional, IsString, ValidateNested } from "class-validator"
 import { MessageModel } from "./services.dto"
+
+class OtherItem {
+    @ValidateNested()
+    @Type(() => MessageModel)
+    key: MessageModel; // { uz: "Шумоподавление", ru: "Shumni kamaytirish" }
+  
+    @IsOptional()
+    @IsString()
+    value_ru?: string; // "+" yoki raqam
+    @IsOptional()
+    @IsString()
+    value_uz?: string;
+  }
 
 export class CreateHearingToolDto {
     @IsString()
@@ -20,6 +33,21 @@ export class CreateHearingToolDto {
     @ValidateNested({ each: true })
     @Type(() => MessageModel)
     description: string
+
+    @IsOptional()
+    @IsArray()
+    @ValidateNested({ each: true })
+    @Type(() => OtherItem)
+    other?: OtherItem[];
+
+    @IsOptional()
+    @IsArray()
+    @ValidateNested({ each: true })
+    @Type(() => OtherItem)
+    anotherOther?: OtherItem[];
+
+    @IsString()
+    imgRange: string 
 }
 
 export class UpdateHearingToolDto {
@@ -46,4 +74,19 @@ export class UpdateHearingToolDto {
     @Type(() => MessageModel)
     @IsOptional()
     description?: string
+
+    @IsOptional()
+    @IsArray()
+    @ValidateNested({ each: true })
+    @Type(() => OtherItem)
+    other?: OtherItem[]
+
+    @IsOptional()
+    @IsArray()
+    @ValidateNested({ each: true })
+    @Type(() => OtherItem)
+    anotherOther?: OtherItem[];
+    
+    @IsString()
+    imgRange: string
 }
