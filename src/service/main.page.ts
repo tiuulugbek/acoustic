@@ -7,7 +7,7 @@ const services_dictonary = { ru: 'Наши услуги', uz: 'Bizning xizmatlar
 const child_dictonary = { ru: 'Дети и слух', uz: 'Bolalar eshitish vositalari' }
 const catalog_dictonary = { ru: 'Каталог', uz: 'Katalog' }
 const mission_dictonary = { ru: 'Наша миссия', uz: 'Bizning vazifamiz' }
-const company_dictonary = { ru: 'Костные слуховые аппараты и импланты', uz: 'Suyak o‘tkazuvchanligi eshitish moslamalari va implantlar' }
+const company_dictonary = { ru: 'Кохлеарные импланты Cochlear', uz: 'Кохлеарные импланты Cochlear' }
 
 const mainPage = (req: Request, res: Response, next: NextFunction) => {
     try {
@@ -23,7 +23,6 @@ const mainPage = (req: Request, res: Response, next: NextFunction) => {
         let mainabout_cards = about_cards.filter(el => el.main)
         let maincategory_cards = category_cards.filter(el => el.main)
         let mainPage = []
-        
 
         mainPage.push({
             title: services_dictonary[lang],

@@ -1,10 +1,30 @@
 [
     {
+        "id": 1,
+        "main": true,
+        "img_post": "https://sluh.by/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2024/12/service-baby-1600-100-1536x960.png.webp",
+        "post": "Детские сурдологи сети Центров хорошего слуха – профессионалы, специализирующиеся на обследовании слуха у детей. В отличие от ЛОР-врачей, сурдологи занимаются исключительно проблемами уха и слуха, поэтому в совершенстве владеют всеми современными объективными и субъективными методами диагностики, которые применяются в детском возрасте. На первичной консультации детский сурдолог проведет комплексное обследование слуха, выдаст заключение, и при наличии патологии слуха разработает индивидуальную программу реабилитации слуха у ребенка.",
+        "img": "https://sluh.by/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2022/03/konsultacia-detskogo-surdologa.jpg.webp",
+        "title": "Bolalarda eshitish halokati",
+        "text": "Bolada erta yoshda eshitish qobiliyatini yo'qotish belgilarini aniqlash ota-onalar va shifokorlar uchun muhim vazifadir.",
+        "link": ""
+    },
+    {
+        "id": 2,
+        "main": true,
+        "img_post": "https://sluh.by/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2024/12/service-baby-1600-100-1536x960.png.webp",
+        "post": "Детские сурдологи сети Центров хорошего слуха – профессионалы, специализирующиеся на обследовании слуха у детей. В отличие от ЛОР-врачей, сурдологи занимаются исключительно проблемами уха и слуха, поэтому в совершенстве владеют всеми современными объективными и субъективными методами диагностики, которые применяются в детском возрасте. На первичной консультации детский сурдолог проведет комплексное обследование слуха, выдаст заключение, и при наличии патологии слуха разработает индивидуальную программу реабилитации слуха у ребенка.",
+        "img": "https://sluh.by/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2022/03/konsultacia-detskogo-surdologa.jpg.webp",
+        "title": "Bolalarda eshitish qobiliyatini yo'qotish belgilari",
+        "text": "Bola rivojlanishining har bir davri atrof-muhit tovushlariga ma'lum reaktsiyalar bilan tavsiflanadi.",
+        "link": ""
+    },
+    {
         "id": 3,
         "main": true,
         "img_post": "https://sluh.by/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2024/12/service-baby-1600-100-1536x960.png.webp",
         "post": "Детские сурдологи сети Центров хорошего слуха – профессионалы, специализирующиеся на обследовании слуха у детей. В отличие от ЛОР-врачей, сурдологи занимаются исключительно проблемами уха и слуха, поэтому в совершенстве владеют всеми современными объективными и субъективными методами диагностики, которые применяются в детском возрасте. На первичной консультации детский сурдолог проведет комплексное обследование слуха, выдаст заключение, и при наличии патологии слуха разработает индивидуальную программу реабилитации слуха у ребенка.",
-        "img": "https://backend.acoustic.uz/images/1756196234266-418489600-Bolada foydalanish yo'qligini qanday.jpg",
+        "img": "https://sluh.by/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2022/03/konsultacia-detskogo-surdologa.jpg.webp",
         "title": "Bolada eshitish qobiliyati yo'qligini qanday aniqlash mumkin",
         "text": "Ota-onalarning asosiy vazifasi - audiolog bilan birgalikda bolaning eshitish qobiliyatini imkon qadar erta aniqlash.",
         "link": ""
@@ -12,11 +32,21 @@
     {
         "id": 4,
         "main": true,
-        "img_post": "https://backend.acoustic.uz/images/1756196281846-749727880-Farzandingizni eshitish testiga qanday tayyorlash kerak.jpg",
+        "img_post": "https://sluh.by/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2024/12/service-baby-1600-100-1536x960.png.webp",
         "post": "Детские сурдологи сети Центров хорошего слуха – профессионалы, специализирующиеся на обследовании слуха у детей. В отличие от ЛОР-врачей, сурдологи занимаются исключительно проблемами уха и слуха, поэтому в совершенстве владеют всеми современными объективными и субъективными методами диагностики, которые применяются в детском возрасте. На первичной консультации детский сурдолог проведет комплексное обследование слуха, выдаст заключение, и при наличии патологии слуха разработает индивидуальную программу реабилитации слуха у ребенка.",
-        "img": "https://backend.acoustic.uz/images/1756196279266-973561066-Farzandingizni eshitish testiga qanday tayyorlash kerak.jpg",
+        "img": "https://sluh.by/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2022/03/konsultacia-detskogo-surdologa.jpg.webp",
         "title": "Farzandingizni eshitish testiga qanday tayyorlash kerak",
         "text": "Bolaning yoshi va rejalashtirilgan tekshiruv usuliga qarab, bolani eshitish testiga qanday qilib to'g'ri tayyorlash kerak.",
+        "link": ""
+    },
+    {
+        "id": 5,
+        "main": true,
+        "img_post": "https://sluh.by/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2024/12/service-baby-1600-100-1536x960.png.webp",
+        "post": "Детские сурдологи сети Центров хорошего слуха – профессионалы, специализирующиеся на обследовании слуха у детей. В отличие от ЛОР-врачей, сурдологи занимаются исключительно проблемами уха и слуха, поэтому в совершенстве владеют всеми современными объективными и субъективными методами диагностики, которые применяются в детском возрасте. На первичной консультации детский сурдолог проведет комплексное обследование слуха, выдаст заключение, и при наличии патологии слуха разработает индивидуальную программу реабилитации слуха у ребенка.",
+        "img": "https://sluh.by/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2022/03/konsultacia-detskogo-surdologa.jpg.webp",
+        "title": "Bolalarda eshitish qobiliyatini yo'qotishni tuzatish",
+        "text": "Bolalarda eshitish qobiliyatining yo'qolishini muvaffaqiyatli tuzatish nutqni normal eshitadigan tengdoshlari bilan teng ravishda rivojlanishiga olib keladi.",
         "link": ""
     },
     {
@@ -24,7 +54,7 @@
         "main": true,
         "img_post": "https://sluh.by/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2024/12/service-baby-1600-100-1536x960.png.webp",
         "post": "Детские сурдологи сети Центров хорошего слуха – профессионалы, специализирующиеся на обследовании слуха у детей. В отличие от ЛОР-врачей, сурдологи занимаются исключительно проблемами уха и слуха, поэтому в совершенстве владеют всеми современными объективными и субъективными методами диагностики, которые применяются в детском возрасте. На первичной консультации детский сурдолог проведет комплексное обследование слуха, выдаст заключение, и при наличии патологии слуха разработает индивидуальную программу реабилитации слуха у ребенка.",
-        "img": "https://backend.acoustic.uz/images/1756196295008-367391479-Bolalarda eshitish korreksiyasining xususiyatlari.jpg",
+        "img": "https://sluh.by/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2022/03/konsultacia-detskogo-surdologa.jpg.webp",
         "title": "Bolalarda eshitish korreksiyasining xususiyatlari",
         "text": "Eshitish buzilishini tuzatish uchun yaxshi eshitish markazlarida yosh bemorlarni boshqarish sxemasi.",
         "link": ""
@@ -32,9 +62,9 @@
     {
         "id": 7,
         "main": false,
-        "img_post": "https://backend.acoustic.uz/images/1756196334252-159666279-Bolalarga yordam molajasi.jpg",
+        "img_post": "https://sluh.by/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2024/12/service-baby-1600-100-1536x960.png.webp",
         "post": "Детские сурдологи сети Центров хорошего слуха – профессионалы, специализирующиеся на обследовании слуха у детей. В отличие от ЛОР-врачей, сурдологи занимаются исключительно проблемами уха и слуха, поэтому в совершенстве владеют всеми современными объективными и субъективными методами диагностики, которые применяются в детском возрасте. На первичной консультации детский сурдолог проведет комплексное обследование слуха, выдаст заключение, и при наличии патологии слуха разработает индивидуальную программу реабилитации слуха у ребенка.",
-        "img": "https://backend.acoustic.uz/images/1756196332744-149028139-Bolalarga yordam molajasi.jpg",
+        "img": "https://sluh.by/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2022/03/konsultacia-detskogo-surdologa.jpg.webp",
         "title": "Erta tashxis muvaffaqiyatli reabilitatsiyaning kalitidir",
         "text": "Farzandingiz eshitish qobiliyatiga ega emasligiga shubha qilsangiz, vaqtni behuda sarflamaslik kerak.",
         "link": ""
@@ -42,61 +72,41 @@
     {
         "id": 8,
         "main": false,
-        "img_post": "https://backend.acoustic.uz/images/1756196358067-518121352-Bolada_eshitish_qobiliyati_yo'qligini_qanday_aniqlash_mumkin.jpg",
+        "img_post": "https://sluh.by/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2024/12/service-baby-1600-100-1536x960.png.webp",
         "post": "Детские сурдологи сети Центров хорошего слуха – профессионалы, специализирующиеся на обследовании слуха у детей. В отличие от ЛОР-врачей, сурдологи занимаются исключительно проблемами уха и слуха, поэтому в совершенстве владеют всеми современными объективными и субъективными методами диагностики, которые применяются в детском возрасте. На первичной консультации детский сурдолог проведет комплексное обследование слуха, выдаст заключение, и при наличии патологии слуха разработает индивидуальную программу реабилитации слуха у ребенка.",
-        "img": "https://backend.acoustic.uz/images/1756196355907-278168355-Bolada_eshitish_qobiliyati_yo'qligini_qanday_aniqlash_mumkin.jpg",
+        "img": "https://sluh.by/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2022/03/konsultacia-detskogo-surdologa.jpg.webp",
         "title": "Bola audio skriningdan o'tmadi, nima qilish kerak?",
         "text": "Audio skrining oddiy, tez va og'riqsiz test bo'lib, eshitish tizimida patologiya mavjudligini aniqlash imkonini beradi.",
         "link": ""
     },
     {
-        "id": 12,
-        "link": "",
-        "img": "https://backend.acoustic.uz/images/1756196081554-271613436-Audiologdan_so'rashingiz_kerak_bo'lgan_muhim_savollar.jpg",
-        "post": "<p>Audiologdan so'rashingiz kerak bo'lgan muhim savollar:</p><p><br></p><p>1) Eshitish moslamasini qanday to'g'ri tanlash mumkin?</p><p>Ko'rib chiqilishi kerak bo'lgan omillar quyidagilardir: turmush tarzingiz, eshitish qobiliyatini yo'qotish darajasi va byudjet.</p><p><br></p><p>2) Eshitishni tiklash imkoniyatlari?</p><p>Eshitish qobiliyatini yo'qotish turiga va og'irligiga qarab, Audiolog turli xil tiklash imkoniyatlarini tavsiya qilishi mumkin. Bunga quyidagilar kirishi mumkin: eshitish moslamalari, koxlear implantlar yoki boshqa yordamchi moslamalar.</p><p><br></p><p>3) Eshitish moslamalarini sotib olsam va ularning ishlashidan qoniqmasam nima bo'ladi?</p><p>Ko'pgina eshitish markazlari sizga eshitish moslamalari uchun mos bo'lgan sinov muddatini taklif qiladi, shunda siz chekni olishingizdan oldin qoniqishingizga ishonch hosil qilishingiz mumkin. Eshitish markazingiz shunga o'xshash narsani taklif qiladimi yoki yo'qligini bilib oling va agar shunday bo'lsa, tafsilotlarni so'rab oling.</p>",
-        "title": "Audiologdan so'rashingiz kerak bo'lgan muhim savollar",
-        "img_post": "https://backend.acoustic.uz/images/1756196083992-682019040-Audiologdan_so'rashingiz_kerak_bo'lgan_muhim_savollar.jpg",
-        "main": true,
-        "text": "<p>Audiologga murojaat qilganingizda, eshitish moslamasini tanlash, eshitishni tiklash imkoniyatlari va sinov muddati haqida savollarni berishni unutmang.</p>"
-    },
-    {
-        "id": 13,
-        "link": "",
-        "img": "https://backend.acoustic.uz/images/1756196127644-768381561-Eshitishni kechiktirmang, qabulga yoziling!.jpg",
-        "post": "<p>Nega hoziroq qabulga yozilishingiz kerak?</p><p><br></p><p>- To'g'ri maslahat: Bizning mutaxassislarimiz sizga individual yondashuv asosida to'g'ri va foydali maslahat berishadi.</p><p>- Zamonaviy texnologiyalar: Biz zamonaviy va yuqori aniqlikdagi eshitish moslamalarini taklif etamiz.</p><p>- Tezkor xizmat: Tez va samarali xizmatimiz orqali siz qisqa vaqt ichida eshitish qobiliyatingizni yaxshilashingiz mumkin.</p><p>- Salomatlikka e'tibor: Eshitish qobiliyatingizni yaxshilash orqali umumiy salomatligingizni saqlang va hayotingiz sifati oshiring.</p><p><br></p><p>Qanday qilib qabulga yozilishingiz mumkin?</p><p><br></p><p>1. Bizga qo'ng'iroq qiling: 1385 raqamiga qo'ng'iroq qiling va qabul vaqtini belgilang. </p><p>2. Online yoziling: Veb-saytimiz orqali online ariza yuborish imkoniyati mavjud.</p><p>3. Ofisimizga tashrif buyuring: Manzilimizga kelib, shaxsan yozilish imkoniyati mavjud.</p><p><br></p><p>Eshitish qobiliyatingizni yaxshilash uchun birinchi qadamni hoziroq tashlang. Eshitishni kechiktirmang, hoziroq qabulga yoziling va hayotingizni yangi darajaga ko'taring!</p>",
-        "title": "Eshitishni kechiktirmang, qabulga yoziling!",
-        "img_post": "https://backend.acoustic.uz/images/1756196132767-3646092-Eshitishni kechiktirmang, qabulga yoziling!.jpg",
-        "main": true,
-        "text": "<p>Eshitish qobiliyatingizni vaqtida tekshirish va muammo aniqlanganda tezkor chora ko'rish bu muammolarni oldini olishga yordam beradi.</p>"
-    },
-    {
-        "id": 14,
-        "link": "",
-        "img": "https://backend.acoustic.uz/images/1756196146474-38385725-Shaxsiy quloq qolipi.jpg",
-        "post": "<p>Quyida bu jarayonning asosiy bosqichlari keltirilgan:</p><p><br></p><p>1. Quloqni tekshirish:</p><p>Mutaxassis, odatda eshitish moslamalari bo'yicha mutaxassis yoki audiolog, quloqni maxsus vositalar yordamida tekshiradi. Bu quloqdagi har qanday to'siq yoki muammoni aniqlash uchun qilinadi.</p><p><br></p><p>2. Quloqni himoya qilish:</p><p>Mutaxassis quloq kanalining ichki qismini himoya qilish uchun maxsus paxta yoki shunga o'xshash narsa bilan to'siq qo'yadi. Bu esa qolip materialining quloqning ichki qismiga o'tishiga yo'l qo'ymaydi.</p><p><br></p><p>3. Qolip materialini kiritish:</p><p>Keyin mutaxassis quloq kanaliga maxsus qolip materialini (odatda silikondan yasalgan) kiritadi. Bu massa quloq kanalining shaklini olish uchun ishlatiladi. Qolip massasi quloq kanaliga teng taqsimlanadi va unda bir necha daqiqa davomida qoladi.</p><p><br></p><p>4. Qolipni olish:</p><p>Qolip materiali quloqda qotgandan keyin, mutaxassis uni ehtiyotkorlik bilan chiqarib oladi. Bu qolip quloq kanalining aniq shaklini beradi.</p><p><br></p><p>5. Qolipni tayyorlash:</p><p>Olingan qolip asosida individual eshitish moslamasi yoki boshqa eshitish moslamalari uchun aniq shaklda qoliplar ishlab chiqariladi. Bu jarayon laboratoriyada amalga oshiriladi va moslama tayyorlangandan keyin shaxsga moslashtiriladi.</p><p><br></p><p>6. Sinov va sozlash:</p><p>Qolip tayyor bo'lgach, shaxsga moslashuvi va qulayligi tekshiriladi.</p><p><br></p><p>Bu jarayon har bir shaxsning quloq tuzilishiga mos eshitish moslamalarini tayyorlash uchun muhimdir bu o'z navbatida eshitish qobiliyatini maksimal darajada yaxshilashga yordam beradi.</p>",
-        "title": "Individual qolip qanday olinishini bilasizmi?",
-        "img_post": "https://backend.acoustic.uz/images/1756196160139-674996692-Shaxsiy quloq qolipi.jpg",
-        "main": true,
-        "text": "<p>Quloqdan individual qolip olish jarayoni mutaxassislikni talab qiladigan jarayon bo'lib, bu eshitish moslamalarining aniq va qulay joylashishini ta'minlash uchun zarurdir.</p>"
-    },
-    {
-        "id": 15,
-        "link": "",
-        "img": "https://backend.acoustic.uz/images/1758013791488-614937781-1.jpg",
-        "post": "<h1>Nima uchun Ponto 5 ni tanlashingiz kerak?</h1><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>360° tovush manzarasi va shovqinda nutqni tushunish:</strong></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span> OpenSound Navigator™ texnologiyasi atrofdagi tovushlarni ochiq uslubda boshqaradi.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>“Fidbek” (vizillash) oldini olish:</strong></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span> OpenSound Optimizer™ akustik aloqa (feedback) paydo bo‘lishidan oldin aniqlab bartaraf etadi; barqaror kuchaytirishni ~ <strong>+6 dB</strong> gacha oshirishga yordam beradi.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>To‘g‘ridan-to‘g‘ri ulanish va striming:</strong></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span> 2.4 GHz Bluetooth® Low Energy orqali telefon, TV va boshqa qurilmalarga ulanish.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Masofadan sozlash (RemoteCare):</strong></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span> Mutaxassis masofadan turib dasturlashi va sozlashi mumkin.</li></ol><h1>Modellar va mos kelish diapazoni</h1><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Ponto 5 Mini</strong></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span> Ixcham va sezilmaydigan dizayn</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span> BC eshitish chegarasi <strong>45 dB HL</strong> gacha bo‘lganlar uchun</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span> O‘lchami taxm. <strong>26×19×11 mm</strong>, <strong>IP57</strong></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span> Batareya turi: <strong>312</strong></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Ponto 5 SuperPower (SP)</strong></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Kuchliroq variant</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>BC <strong>65 dB HL</strong> gacha mos</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Dizayn Ponto 3 SP’dan ham ixchamroq</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>To‘g‘ridan-to‘g‘ri strimingni qo‘llab-quvvatlaydi</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Batareya: <strong>675P</strong></li></ol><h1>Qo‘shimcha imkoniyatlar</h1><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Ilovalar: </strong>Oticon Companion / Ponto Care — hajm/ovoz, dasturlar, “find my hearing aid” va h.k.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Aksessuarlar:</strong> EduMic (o‘qituvchi/ma’ruzachidan bevosita ovoz uzatish), yumshoq <strong>Softband</strong> (jarrohliksiz sinab ko‘rish uchun), turli qoplamalar va stikerlar.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Pediatriya:</strong> Odatda jarrohlik <strong>5 yoshdan</strong> boshlab ko‘rib chiqiladi; undan oldin <strong>Softband</strong> bilan foydalanish mumkin.</li></ol><p><br></p>",
-        "title": "Oticon Medical Ponto 5",
-        "img_post": "",
+        "id": 9,
         "main": false,
-        "text": "<p>Oticon Medical Ponto 5 — bu suyak orqali eshitishni yaxshilovchi (BAHS) tizim bo‘lib, tovushni teri ustidan o‘tmay, bevosita suyak orqali ichki quloqqa yetkazadi.</p>"
+        "img_post": "https://sluh.by/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2024/12/service-baby-1600-100-1536x960.png.webp",
+        "post": "Детские сурдологи сети Центров хорошего слуха – профессионалы, специализирующиеся на обследовании слуха у детей. В отличие от ЛОР-врачей, сурдологи занимаются исключительно проблемами уха и слуха, поэтому в совершенстве владеют всеми современными объективными и субъективными методами диагностики, которые применяются в детском возрасте. На первичной консультации детский сурдолог проведет комплексное обследование слуха, выдаст заключение, и при наличии патологии слуха разработает индивидуальную программу реабилитации слуха у ребенка.",
+        "img": "https://sluh.by/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2022/03/konsultacia-detskogo-surdologa.jpg.webp",
+        "title": "Eshitish (sinf) nevropatiyasi",
+        "text": "Qanday xavf omillari patologiyaning mavjudligini ko'rsatishi mumkin.",
+        "link": ""
     },
     {
-        "id": 16,
-        "link": "",
-        "img": "https://backend.acoustic.uz/images/1758194277856-200891239-3.jpg",
-        "post": "<p><strong>Suyak o‘tkazuvchanligi eshitish moslamalari</strong> — tovushni quloq yo‘li orqali emas, balki <strong>bosh suyagi tebranishlari</strong> orqali ichki quloq va eshitish nerviga yetkazadigan raqamli qurilmalardir. Shuning uchun tashqi yoki o‘rta quloqdagi xalaqitlar bo‘lsa ham, tovush “aylanma yo‘l” bilan ichki quloqqa boradi.</p><h3>Qanday ishlaydi?</h3><ol><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Mikrofon tovushni oladi.</li><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Protsessor signalni tozalab, nutqni ajratadi.</li><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Transduser</strong> tovushni <strong>tebranish</strong>ga aylantiradi.</li><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Tebranish bosh suyagi orqali <strong>ichki quloq</strong>ka o‘tadi.</li></ol><h3>Kimlar uchun mos?</h3><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Tashqi/o‘rta quloq muammolari (atrezia, mikrotia, surunkali otit, pardadagi shikast).</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Aralash</strong> eshitish pasayishi (BC ostonalari mos bo‘lsa).</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Bir tomonlama kar-soqovlik (SSD)</strong> — sog‘lom quloqqa “ko‘prik” sifatida.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Quloq ichiga apparat taqa olmaydigan, ekzema/dermatitli bemorlar.</li></ol><h3>Turlari</h3><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Jarrohliksiz</strong>:</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Soft band / hard band</strong> — transduser mastoidga yengil bosiladi (bolalar/ test davri).</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Yopishtirma (adhesive)</strong> platformalar — ayrim modellarda.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Implantatsion</strong>:</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Abutment</strong> yoki <strong>magnitli</strong> tizimlar (masalan, Ponto, BAHA, Bonebridge va b.).</li></ol><h3>Afzalliklari</h3><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Jarrohliksiz variant bor — erta reabilitatsiya va tez sinov.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Quloq yo‘li ochiq</strong> qoladi (gigiyena, surunkali otitda qulay).</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Shovqinni kamaytirish, aks-aloqa nazorati, nutqni kuchaytirish kabi <strong>raqamli funksiyalar</strong>.</li></ol><h3>Cheklovlar va ehtiyot choralar</h3><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Natija <strong>suyak ostonalari</strong>ga bog‘liq (audiometriya shart).</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Teri bilan tutash joyda bosim/iritatsiya kuzatilsa, taqishni to‘xtatib, mutaxassisga murojaat qiling.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Implantatsiya — jarrohlik; qaror LOR/audiolog bilan qabul qilinadi.</li></ol><h3>Tanlash jarayoni (qadam-baqadam)</h3><ol><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Audiologik tekshiruv</strong> (tonal/suhbat audiometriyasi, BC ostonalari).</li><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Sinov taqish</strong> (soft band/yopishtirma) kundalik hayotda.</li><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Model va quvvat</strong>ni tanlash (yosh, muhit, o‘qish/sport).</li><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Sozlash</strong> — audiogramma bo‘yicha.</li><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Kuzatuv</strong> — teri parvarishi va tinglash strategiyalari.</li></ol><h3>Parvarish bo‘yicha qisqa maslahatlar</h3><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Teri yuzasini toza-quruq tuting, bosim izi bo‘lsa tanaffus qiling.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Batareyalarni bolalardan yiroq saqlang.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Namlik va zarbadan ehtiyot bo‘ling.</li></ol><p><br></p>",
-        "title": "Suyak o‘tkazuvchanligi eshitish moslamalari: nima, kimlar uchun va qanday ishlaydi?",
-        "img_post": "https://backend.acoustic.uz/images/1758194372546-577212720-3.jpg",
+        "id": 10,
         "main": false,
-        "text": "<p><strong>Suyak o‘tkazuvchanligi eshitish moslamalari</strong> — tovushni quloq yo‘li orqali emas, balki <strong>bosh suyagi tebranishlari</strong> orqali ichki quloq va eshitish nerviga yetkazadigan raqamli qurilmalardir.</p>"
+        "img_post": "https://sluh.by/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2024/12/service-baby-1600-100-1536x960.png.webp",
+        "post": "Детские сурдологи сети Центров хорошего слуха – профессионалы, специализирующиеся на обследовании слуха у детей. В отличие от ЛОР-врачей, сурдологи занимаются исключительно проблемами уха и слуха, поэтому в совершенстве владеют всеми современными объективными и субъективными методами диагностики, которые применяются в детском возрасте. На первичной консультации детский сурдолог проведет комплексное обследование слуха, выдаст заключение, и при наличии патологии слуха разработает индивидуальную программу реабилитации слуха у ребенка.",
+        "img": "https://sluh.by/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2022/03/konsultacia-detskogo-surdologa.jpg.webp",
+        "title": "Bolalarda quloq infektsiyalari",
+        "text": "Nima uchun bolalarda otit ommaviy axborot vositalari kattalarga qaraganda tez-tez uchraydi? Bolada quloq og'rig'i borligini qanday tushunish mumkin. Otit ommaviy axborot vositalarini davolash qanday? Quloq infektsiyalari va antibiotiklar.",
+        "link": ""
+    },
+    {
+        "id": 11,
+        "main": false,
+        "img_post": "https://sluh.by/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2024/12/service-baby-1600-100-1536x960.png.webp",
+        "post": "Детские сурдологи сети Центров хорошего слуха – профессионалы, специализирующиеся на обследовании слуха у детей. В отличие от ЛОР-врачей, сурдологи занимаются исключительно проблемами уха и слуха, поэтому в совершенстве владеют всеми современными объективными и субъективными методами диагностики, которые применяются в детском возрасте. На первичной консультации детский сурдолог проведет комплексное обследование слуха, выдаст заключение, и при наличии патологии слуха разработает индивидуальную программу реабилитации слуха у ребенка.",
+        "img": "https://sluh.by/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2022/03/konsultacia-detskogo-surdologa.jpg.webp",
+        "title": "Kichkina bemorlarimizning yutuqlari",
+        "text": "Ushbu bo'lim bolalariga eshitish qobiliyatini yo'qotish tashxisi qo'yilgan ota-onalar uchun mo'ljallangan.",
+        "link": ""
     }
 ]
